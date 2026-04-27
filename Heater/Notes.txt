@@ -1,0 +1,1 @@
+Use a PWM frequency somewhere between 1Hz and 10Hz

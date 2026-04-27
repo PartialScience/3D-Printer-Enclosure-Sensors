@@ -1,0 +1,8 @@
+"Reference","Value","Datasheet","Footprint","Qty","DNP","Mouser Part Number"
+"BME280","BME280","https://datasheet.datasheetarchive.com/originals/distributors/DKDS-24/462906.pdf","BME280","1","","262-BME280"
+"C1,C2,C3","C","~","Capacitor_SMD:C_0805_2012Metric","3","","581-KAM21BR71H104JT "
+"J1,J2","Conn_01x04_Pin","~","Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal","2","",""
+"MCP9808","MCP9808T-E_MS","https://ww1.microchip.com/downloads/en/DeviceDoc/25095A.pdf","SOP65P490X110-8N","1","","579-MCP9808T-E/MS"
+"R1,R2,R3,R4","4.7K","~","Resistor_SMD:R_0805_2012Metric","4","","667-ERA-6ARB472V"
+"R5,R6,R7,R8","10K","~","Resistor_SMD:R_0805_2012Metric","4","","667-ERA-6AED103V "
+"S1","2454982-3","https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Customer+Drawing%7F2454982%7F1%7Fpdf%7FEnglish%7FENG_CD_2454982_1.pdf%7F2454982-3","24549823","1","","655-2454982-3"

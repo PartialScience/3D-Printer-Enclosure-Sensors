@@ -1,0 +1,64 @@
+# KiCad temporary / autosave / lock files
+*.bak
+*.bck
+*-bak
+*-bak*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*~
+~*
+~*.lck
+_autosave-*
+\#auto_saved_files\#
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+
+# KiCad caches and per-user state
+fp-info-cache
+*-cache*
+*.kicad_prl
+
+# KiCad auto-backup folders
+**/*-backups/
+**/*-backups/*.zip
+
+# Netlists / autorouter exports
+*.net
+*.dsn
+*.ses
+
+# Manufacturing outputs (gerbers, drill files, fab zips)
+*.gbr
+*.drl
+*.zip
+
+# PCB fab-service folders (jlcpcb, pcbway, generic production)
+**/jlcpcb*/
+**/JLCPCB*/
+**/pcbway*/
+**/PCBWay*/
+**/Production/
+**/production/
+**/production_files/
+
+# Fab-toolkit local options
+**/fabrication-toolkit-options.json
+
+# WaveForms workspace state (per-machine)
+*.dwf3work
+
+# Inventor "OldVersions" auto-saves (treated as backups)
+**/OldVersions/
+
+# Inventor temp / lock files
+*.lck
+*.ipj.lck
+
+# VSCode local-history extension
+.history/
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
